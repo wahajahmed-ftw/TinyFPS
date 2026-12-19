@@ -1,0 +1,6 @@
+# build output
+/dist/
+/release/
+# PresentMon is downloaded by build.ps1
+/vendor/
+*.log
