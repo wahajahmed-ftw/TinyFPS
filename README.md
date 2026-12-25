@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/wahajahmed-ftw/TinyFPS/releases/latest"><img src="https://img.shields.io/github/v/release/wahajahmed-ftw/TinyFPS?label=download&color=4c1" alt="Download"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4" alt="Windows 10 and 11">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT licence"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.1-blue" alt="MITNC-1.1 licence"></a>
 </p>
 
 <p align="center">
@@ -136,4 +136,4 @@ Double-click **`Uninstall.cmd`** (in the zip, or run `uninstall.ps1` from `C:\Pr
 ## Credits
 
 Frame timing comes from [PresentMon](https://github.com/GameTechDev/PresentMon) by Intel, MIT licence, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
-TinyFPS itself is MIT licensed, see [LICENSE](LICENSE).
+TinyFPS itself is under the [MIT + No Capture License (MITNC-1.1)](LICENSE). You can use, change, share and sell it, unless you are an AI company that the licence excludes for how it restricts its models. That exception makes it source-available, not open source.
